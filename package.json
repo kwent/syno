@@ -81,7 +81,7 @@
     "@types/node": "^26.0.0",
     "@types/pluralize": "^0.0.33",
     "libsodium-wrappers-sumo": "^0.8.2",
-    "oxfmt": "^0.79.0",
+    "oxfmt": "^0.80.0",
     "oxlint": "^1.94.0",
     "oxlint-tsgolint": "^7.0.2008",
     "publint": "^0.3.25",
